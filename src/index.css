@@ -1,0 +1,104 @@
+:root {
+  --bg: #f6f7fb;
+  --text: #1f2430;
+  --primary: #ff6a00;
+  --primary-dark: #d95a00;
+  --card: #ffffff;
+  --border: #e3e6ee;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+h1 { padding: 0 1rem; }
+
+/* navbar */
+nav {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  background: var(--primary);
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+nav a:hover { text-decoration: underline; }
+
+/* buttons */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+}
+button:hover { background: var(--primary-dark); }
+
+/* shop grid + cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+.card img { width: 100%; height: 150px; object-fit: contain; }
+.card h3 { font-size: 0.95rem; margin: 0; flex-grow: 1; }
+.card p { margin: 0; font-weight: 700; color: var(--primary); }
+
+.qty { display: flex; gap: 0.25rem; }
+.qty input {
+  width: 3.5rem;
+  text-align: center;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+/* cart */
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin: 0.5rem 1rem;
+}
+.cart-item span:first-child { flex-grow: 1; }
+
+/* home */
+.home { text-align: center; padding: 4rem 1rem; }
+.home a {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  background: var(--primary);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
